@@ -24,7 +24,7 @@ Ligne 21: génère les crafts... le premier argument doit être le nom du module
 
 ### [YAML exemple](https://github.com/Gaby2907/AtomicBalistic/blob/master/Modules/CraftCore/Exemple/Exemple.yml)
 
-Les 6 premières lignes sont obligatoires.  
+Les 6 premières lignes sont obligatoires (voir le YAML Exemple pour les lignes et code).  
 Ligne 1 : Rien de spéciale mais obligatoire  
 Ligne 2 : La version, vous pouvez l'utiliser pour vérifier que le serveur a bien la dernière version des crafts  
 Ligne 3 : Le nom de votre module  
