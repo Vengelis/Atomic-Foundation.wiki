@@ -39,6 +39,7 @@ et resources: indique les ressources nécessaires
 ***
 ## Le système d'item
 les items dans le YAML peuvent avoir jusqu'à 3 valeurs : 
+
 --item: (obligatoire) ex: --item:3 stone
 
 --name: nom personnalisé ex:--item:3 stone --name:&ctest
