@@ -24,14 +24,20 @@ Ligne 21: génère les crafts... le premier argument doit être le nom du module
 
 ### [YAML exemple](https://github.com/Gaby2907/AtomicBalistic/blob/master/Modules/CraftCore/Exemple/Exemple.yml)
 
-Les 6 premières lignes sont obligatoires.
-Ligne 1 : Rien de spéciale mais obligatoire
-Ligne 2 : La version, vous pouvez l'utiliser pour vérifier que le serveur a bien la dernière version des crafts
-Ligne 3 : Le nom de votre module
-Ligne 4 : Item représentant le module dans la table de craft de CraftCore (voir plus bas le système d'item et de la table de craft)
-Ligne 6 : Permet de commencer la liste des crafts...
-Ensuite chaque craft utiliser le schéma de la ligne 7 à 10 (et 11 à 16):
-Ici iron gear (et structureframe) représente l'ID du craft...
+Les 6 premières lignes sont obligatoires.  
+Ligne 1 : Rien de spéciale mais obligatoire  
+Ligne 2 : La version, vous pouvez l'utiliser pour vérifier que le serveur a bien la dernière version des crafts  
+Ligne 3 : Le nom de votre module  
+Ligne 4 : Item représentant le module dans la table de craft de CraftCore (voir plus bas le système d'item et de la table  de craft)  
+Ligne 6 : Permet de commencer la liste des crafts...  
+Ensuite chaque craft utiliser le schéma de la ligne 7 à 10 (et 11 à 16):  
+```
+iron gear:
+  result: --item:1 iron ingot --name:&ciron gear --lore:&7Un iron gear
+  resources:
+    - --item:4 iron ingot
+```
+Ici iron gear  représente l'ID du craft...
 result: indique le résultat
 et resources: indique les ressources nécessaires 
 
@@ -40,14 +46,14 @@ et resources: indique les ressources nécessaires
 ## Le système d'item
 les items dans le YAML peuvent avoir jusqu'à 3 valeurs : 
 
---item: (obligatoire) ex: --item:3 stone
+--item: (obligatoire) ex: `--item:3 stone`
 
---name: nom personnalisé ex:--item:3 stone --name:&ctest
+--name: nom personnalisé ex:`--item:3 stone --name:&ctest`
 
---lore: lore personnalisé ex:--item:3 stone --lore:&etTest
+--lore: lore personnalisé ex:`--item:3 stone --lore:&etTest`
 
 Un name peut aller avec un lore: 
 
-ex:--item:3 stone --name:&ctest --lore:&4CECI EST UN LORE
+`--item:3 stone --name:&ctest --lore:&4CECI EST UN LORE`
 
 [EXEMPLE](https://github.com/Gaby2907/AtomicBalistic/blob/master/Modules/CraftCore/Exemple/Exemple.yml)
