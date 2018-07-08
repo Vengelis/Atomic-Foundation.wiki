@@ -57,3 +57,10 @@ Un name peut aller avec un lore:
 `--item:3 stone --name:&ctest --lore:&4CECI EST UN LORE`
 
 [EXEMPLE](https://github.com/Gaby2907/AtomicBalistic/blob/master/Modules/CraftCore/Exemple/Exemple.yml)
+
+
+***
+## Table de craft universel
+![Base - 1 ](https://image.noelshack.com/fichiers/2018/27/7/1531082075-2018-07-08-22-33-28.png)
+![Base - 2](https://image.noelshack.com/fichiers/2018/27/7/1531082075-2018-07-08-22-33-38.png)
+![Base - 3](https://image.noelshack.com/fichiers/2018/27/7/1531082079-2018-07-08-22-33-49.png)
