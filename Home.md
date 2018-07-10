@@ -1,2 +1,4 @@
 Bienvenue sur le wiki d'AtomicFoundation ^^  
-Contribueur : blackmine57, uiytt, Vengelis, Noftaly
+Contribueur : blackmine57, uiytt, Vengelis, noftaly
+
+#Le wiki arrive soon !
