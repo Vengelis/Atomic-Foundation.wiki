@@ -1,4 +1,4 @@
-#Le wiki arrive soon !
+# Le wiki arrive soon !
 
-##Bienvenue sur le wiki d'AtomicFoundation ^^  
+## Bienvenue sur le wiki d'AtomicFoundation ^^  
 Contribueur : blackmine57, uiytt, Vengelis, noftaly
