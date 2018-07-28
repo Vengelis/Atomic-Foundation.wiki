@@ -5,5 +5,15 @@ AtomicFoundation est un skript créé par Vengelis qui permet d'ajouter des miss
 
 ## Commandes
 La principale commande est /atomicbalisticadmin (ou /aba).
+*(<> : obligatoire | [] : facultatif)*
+
 Se décline ensuite plusieurs arguments : 
-* */aba* help
+* **/aba** help *> Affiche la page d'aide*
+* **/aba** modules add *> Permet de télécharger un module (actuellement disponible qu'avec ICBM)*
+* **/aba** modules remove *> Permet de supprimer un module*
+* **/aba** modules list *> Affiche tous les modules téléchargés*
+* **/aba** reload <module> [viewlog] *> Recharge un module. Le view log permet d'afficher les erreurs sur le chat MC. Autrement elles seront dans la console.*
+* **/aba** reload all [viewlog]*> Recharge tous les modules et le coeur.*
+* **/aba** reload [viewlog] *> Recharge le coeur AtomicBalistic.*
+
+# Wiki en création...
