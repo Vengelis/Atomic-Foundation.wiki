@@ -8,9 +8,7 @@
 
 ## Installation du module:
 
-Pour installer le module ICBM, vous allez devoir vous rendre dans le répertoire 'plugins/Skript/scripts/AtomicFoundation/' et déposer le skript ICBM ici.
-
-Loadez le skript 'ICBM'
+Faite la commande "/af modules add ICBM" et votre module s'installera
 
 Vérifiez si les fichiers de configuration dans 'plugins/AtomicFoundation/' sont bien créés. Si ce n'est pas le cas, créez un fichier 'ICBM.yml' dans le répertoire 'plugins/AtomicFoundation/' et ajoutez le code suivant [Pastbin](https://pastebin.com/3wqfzx2M).
 
