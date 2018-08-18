@@ -18,6 +18,7 @@ NomTechniqueDeVotreMissile:
 #       Classe: Conventionnel/Incendiaire/Breche/Cluster/Thermobarique/Nucleaire/AntiMatiere
 #       Type: Roquette/IRBM/ICBM
 ```
+Si vous ne comprenez pas, suivez cet exemple: [Exemple.yml](https://github.com/Vengelis/Atomic-Foundation/blob/master/Modules/ICBM/Exemple.yml)
 
 ##  Comment créer un craft de missile ?
 
@@ -42,15 +43,6 @@ NomDeVotreMissile:
     resources:
         - --item:5 tnt
         - --item:1 arrow 
-```
-
-```
-NomTechniqueDeVotreMissile:
-#       Name: Nom de votre missile
-#       Force: Nombre entier positif
-#       Frappe: Nombre entier positif
-#       Classe: Conventionnel/Incendiaire/Breche/Cluster/Thermobarique/Nucleaire/AntiMatiere
-#       Type: Roquette/IRBM/ICBM
 ```
 
 Si vous ne comprenez pas, suivez cet exemple: [Exemple.yml](https://github.com/Vengelis/Atomic-Foundation/blob/master/Modules/ICBM/Exemple.yml)
