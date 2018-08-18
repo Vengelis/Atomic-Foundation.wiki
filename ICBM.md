@@ -97,7 +97,7 @@ En premier lieu, craftez vous une torche de redstone. Une fois cela fait, posez 
 
 Si vous êtes sur d'avoir renseigné vous coordonnées d'impacte, vous êtes pret à faire feu (cliquez sur le bloc de redstone dans le silo ou dans la remote) ! Si par malheur vous n'avez pas renseigné les coordonnées d'impacte le missile vous retombera dessus !
 
-## Enregistrez une remote:
+## Enregistrer une remote:
 
 En premier lieu craftez la remote, ensuite cliquez dessus une fois. **Le changez pas d'item tant que vous n'avez pas fini la procédure !** Un message va apparaître pour vous demander la fréquence. Ouvrez votre silo, regardez la description du nametag et ecrivez ce qu'il a dans "Fréquence". Ensuite il va vous demander le mot de passe de fréquence à 4 chiffres. Ecrivez le mot de passe et le tour est joué ! Vous allez pouvoir contrôler votre silo à distance. 
 Si vous ne voulez pas enregistrer de fréquence ou que vous voulez arrêter, écrivez dans le tchat "exit".
