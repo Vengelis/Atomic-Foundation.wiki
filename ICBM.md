@@ -88,5 +88,16 @@ Vous n'avez juste à suivre la recette indiquée:
 
 ![Recette](https://image.noelshack.com/fichiers/2018/32/2/1533674509-2018-08-07-22-41-28.png)
 
-# Wiki Non Terminé !
+Le craft des missiles a besoin des composants nommés en description (en lore). Une fois tous les items réunis, cliquez sur la flèche et vous avez votre missile !
 
+## Lancer un missile:
+
+La chose peut paraître simple mais finalement non ! 
+En premier lieu, craftez vous une torche de redstone. Une fois cela fait, posez là à l'endroit où le missile doit exploser et cliquer sur cette dernière (très important sinon ça prend pas en compte la position !). Si vous cliquez dessus, des cordonnées vont apparaître. Cela veut dire que vous avez bien renseigné les coordonnées à tout vos silos !
+
+Si vous êtes sur d'avoir renseigné vous coordonnées d'impacte, vous êtes pret à faire feu (cliquez sur le bloc de redstone dans le silo ou dans la remote) ! Si par malheur vous n'avez pas renseigné les coordonnées d'impacte le missile vous retombera dessus !
+
+## Enregistrez une remote:
+
+En premier lieu craftez la remote, ensuite cliquez dessus une fois. **Le changez pas d'item tant que vous n'avez pas fini la procédure !** Un message va apparaître pour vous demander la fréquence. Ouvrez votre silo, regardez la description du nametag et ecrivez ce qu'il a dans "Fréquence". Ensuite il va vous demander le mot de passe de fréquence à 4 chiffres. Ecrivez le mot de passe et le tour est joué ! Vous allez pouvoir contrôler votre silo à distance. 
+Si vous ne voulez pas enregistrer de fréquence ou que vous voulez arrêter, écrivez dans le tchat "exit".
